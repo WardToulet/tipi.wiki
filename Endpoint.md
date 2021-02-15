@@ -1,13 +1,13 @@
 # Endpoint
 
-In tipi endpoints are a collection of routing rules and bussinesslogic
+In wetu endpoints are a collection of routing rules and bussinesslogic
 that need to be accessed using HTTP. These collections are convieniently grouped
 in an es module.
 
 ## Exports
 
 There are a few required exports for a es module
-to be considered a valid tipi endpoint.
+to be considered a valid wetu endpoint.
 
 If you see an endpoint that is missing one or more of these or contains
 other exports it is likely that [preload](/Preload.md) was used

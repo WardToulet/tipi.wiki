@@ -1,1 +1,1 @@
-Welcome to the tipi wiki!
+Welcome to the wetu wiki!
